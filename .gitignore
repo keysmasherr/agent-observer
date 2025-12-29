@@ -1,6 +1,7 @@
 # Claude Code
 .claude/
 .claude_code/
+docs/claude_code/*.md
 CLAUDE.md
 
 # Python
